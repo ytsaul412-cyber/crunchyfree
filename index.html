@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+x<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --orange: #f47521;
+            --dark: #141519;
+            --grey: #23252b;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--dark);
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            padding: 20px;
+            background: linear-gradient(rgba(0,0,0,0.7), transparent);
+        }
+
+        .logo {
+            color: var(--orange);
+            font-size: 2.5rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .hero {
+            padding: 100px 20px;
+            background: linear-gradient(45deg, rgba(20,21,25,0.9), rgba(244,117,33,0.2)), url('https://wallpaperaccess.com/full/39032.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        h1 { font-size: 3rem; margin-bottom: 10px; }
+        p { font-size: 1.2rem; color: #ccc; }
+
+        .btn-join {
+            display: inline-block;
+            background-color: var(--orange);
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(244, 117, 33, 0.4);
+        }
+
+        .btn-join:hover {
+            transform: scale(1.05);
+            background-color: #ff8a3d;
+        }
+
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 50px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: var(--grey);
+            padding: 20px;
+            border-radius: 10px;
+            width: 250px;
+            border-bottom: 3px solid var(--orange);
+        }
+
+        footer {
+            padding: 40px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .saul-signature {
+            color: var(--orange);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">CrunchyFree</div>
+    </header>
+
+    <section class="hero">
+        <h1>Anime Ilimitado Sin Pagar</h1>
+        <p>Disfruta de tus series favoritas en HD y sin anuncios molestos.</p>
+        <a href="https://discord.gg/zQqu2NDJ6D" class="cta-button" target="_blank">UNIRSE AL SERVIDOR</a>
+    </section>
+
+    <div class="features">
+        <div class="card">
+            <h3>🚀 Sin Anuncios</h3>
+            <p>Mira tus episodios de corrido sin interrupciones.</p>
+        </div>
+        <div class="card">
+            <div class="feature-card">
+    <i class="fas fa-tv"></i>
+    <h3>Calidad 4K/HD</h3>
+    <p>La mejor calidad 4K HD para ver tus anime</p>
+</div>
+        </div>
+        <div class="card">
+            <h3>📱 Multiplataforma</h3>
+            <p>Disponible para PC, Android y Xbox.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Este sitio es beta para el proyecto de la comunidad. de discord</p>
+        <p>Diseño Web <span class="saul-signature">Made by Saul</span> © 2026</p>
+    </footer>
+
+</body>
+</html>
